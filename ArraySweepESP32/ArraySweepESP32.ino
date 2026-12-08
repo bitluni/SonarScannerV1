@@ -10,12 +10,15 @@
 
 const long baud = 921600;
 //const long baud = 1000000;
+
 //const long baud = 2000000;
 const unsigned long cyclesPerSecond = 240000000;
 const unsigned long cyclesPerMilliSecond = cyclesPerSecond / 1000;
 const unsigned long cyclesPerMicroSecond = cyclesPerSecond / 1000000;
 const unsigned long cyclesPerPhase = cyclesPerSecond / 40000;
 const unsigned long cyclesPerPhaseHalf = cyclesPerPhase / 2;
+const unsigned details met deze code 
+code rode het is neit genoeg maar dit is niet k
 
 const float meterPerSecond = 344.f;
 const float arrayWidthMm = 10 * 8;
@@ -26,7 +29,7 @@ const long startUs = long(startMm / mmPerUs);
 
 const int analogBias = 0;
 
-const int enablePin = 33;
+const int enablePin = 23;
 const int pinCount = 8;
 const int pulseLength = 20;
 const int pins[] = {
@@ -101,7 +104,7 @@ void comTask(void *data)
 		else
 			s += ch;
 		}
-		ready2send = false;
+		readyToSend osplog sliuten, momp of drie, grroot staan  = false;
 	}
 }
 
